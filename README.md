@@ -1,5 +1,5 @@
 # Ex.06 Book Front Cover Page Design
-# Date:16.0.2025
+# Date:16.10.2025
 # AIM:
 To design a book front cover page using HTML and CSS.
 
